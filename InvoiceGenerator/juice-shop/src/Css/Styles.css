@@ -1,0 +1,265 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fcefe4; /* Light orange-pink background */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.invoice-generator-container {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width:90%;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 20px;
+}
+
+.header {
+    grid-column: 1 / -1; /* Span across all columns */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    color: #ff6f00; /* Orange color for the title */
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #666;
+    font-size: 1.1em;
+}
+.createbtn{
+    color:white;
+    font-weight: bold;
+    background-color:   #ff6f00;
+    text-align: center;
+    border-radius: 50%;
+
+}
+
+.header .icon-apple,
+.header .icon-dollar {
+    vertical-align: middle;
+    margin: 0 5px;
+}
+
+/* Section Styling */
+.section {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #ff6f00; /* Orange color for section titles */
+}
+
+/* Select Product Section */
+.select-product-section {
+    border: 1px solid #f0f0f0;
+}
+
+.product-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.product-select,
+.quantity-input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.add-product-button {
+    background-color: #ff9800; /* Orange button */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.add-product-button:hover {
+    background-color: #fb8c00;
+}
+
+/* Invoice Items Section */
+.invoice-items-section {
+    border: 1px solid #f0f0f0;
+}
+
+.invoice-items-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.clear-all-button {
+    background: none;
+    border: none;
+    color: #ff6f00; /* Orange text for clear all */
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.invoice-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.invoice-item:last-child {
+    border-bottom: none;
+}
+
+.item-details {
+    flex-grow: 1;
+}
+
+.item-name {
+    font-weight: bold;
+    color: #333;
+}
+
+.item-quantity {
+    color: #777;
+    font-size: 0.9em;
+}
+
+.item-price {
+    font-weight: bold;
+    color: #e91e63; /* Pink color for price */
+}
+
+.remove-item-button {
+    background-color: #ffe0b2; /* Light orange background for remove icon */
+    border: none;
+    border-radius: 5px;
+    padding: 5px 8px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.remove-item-button img {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
+
+.invoice-summary {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.summary-label {
+    color: #555;
+}
+
+.summary-value {
+    font-weight: bold;
+    color: #333;
+}
+
+.total-row {
+    font-size: 1.2em;
+    color: #ff6f00; 
+    font-weight: bold;
+}
+
+.generate-invoice-section {
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.generate-button {
+    background: linear-gradient to right, #4CAF50, #8BC34A;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    width: 100%;
+    margin-bottom: 10px;
+    transition: opacity 0.3s ease;
+}
+
+.generate-button:hover {
+    opacity: 0.9;
+}
+
+.invoice-entry {
+  width: 75%;                /* take full width of container */
+  padding: 10px;
+  border: 1px solid #ea9311;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;     /* prevents overflow */
+  margin-top: 3%;
+}
+.download-button {
+    background-color: #ff9800; 
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s ease;
+    margin-top:2%;
+    border-color: #a25900;
+}
+
+.download-button:hover {
+    background-color: #d27605;
+}
+
+
+
+.download-button:active {
+    transform: translateY(0); 
+}
+
+.download-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 111, 97, 0.4);
+}
